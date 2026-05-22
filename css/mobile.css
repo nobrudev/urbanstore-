@@ -1,0 +1,15 @@
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+  .wpp-wrapper {
+    grid-template-columns: 1fr;
+  }
+  .hero h1 {
+    font-size: clamp(3rem, 15vw, 5rem);
+  }
+  footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}

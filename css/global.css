@@ -1,0 +1,38 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0a0a0a;
+  --bg2: #111111;
+  --bg3: #1a1a1a;
+  --accent: #c8f542;
+  --accent2: #a8d930;
+  --text: #f0f0f0;
+  --text2: #888;
+  --border: #222;
+  --card-bg: #141414;
+  --wpp-green: #25d366;
+  --wpp-dark: #075e54;
+  --wpp-bubble-in: #1f2c34;
+  --wpp-bubble-out: #005c4b;
+  --wpp-bg: #0b141a;
+  --wpp-header: #1f2c34;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "DM Sans", sans-serif;
+  font-weight: 300;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
